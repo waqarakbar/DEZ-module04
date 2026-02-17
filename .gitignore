@@ -50,3 +50,6 @@ sources.json
 
 # Jupyter
 .ipynb_checkpoints/
+
+# Data directory
+data/
